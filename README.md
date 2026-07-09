@@ -1,36 +1,36 @@
-# Hi, I'm Quan
+# 💫 About Me
 
-I like taking messy data and turning it into something people can actually use — a dashboard, a pipeline, a clear answer to "so what does this mean."
+CS student who likes turning messy data into dashboards and answers people can actually use.
 
-**Currently open to Data Analyst / Data Science roles.**
+- 🔨 **Currently working on:** Personal data projects in Power BI and Python while job hunting for Data Analyst roles
+- 📚 **Currently learning:** SQL at a deeper level
+- 🤝 **Looking to collaborate on:** Data analysis / dashboard projects, especially with messy real-world datasets
+- 🙋 **Looking for help with:** Landing my first full-time Data Analyst role
+- 💬 **Ask me about:** Data cleaning, Power BI dashboards, or ETL with Python
+- ⚡ **Fun fact:** My browser tabs are evenly split between anime, ranked games, and spreadsheets
 
-I'm finishing a B.S. in Computer Science (minor in Applied Math) at Fulbright University Vietnam, graduating June 2026. Most of my hands-on experience so far has been in the less glamorous but essential parts of data work — cleaning it, moving it, and making sure the numbers people rely on are actually right. At Zalo I labeled and refined large batches of Vietnamese text data for ML pipelines; before that, at The Sim Co., I replaced a slow, crash-prone Excel workflow with a Python ETL pipeline into PostgreSQL that's still in use today, and automated enough manual work to cut it by ~70%.
-
-## Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-## Featured Projects
-
-**[Beverage Sales Performance Dashboard](https://github.com/n9hquan/Beverage_Sales_Performance_Dashboard)** — Power BI
-Interactive dashboard surfacing revenue KPIs by product, region, and time period from cleaned and transformed sales data.
-
-**[Gender Inequality in the Labor Market](https://github.com/n9hquan/Gender_Inequality_Labor_Market)** — Python
-Cross-country analysis of gender gaps in labor participation, unemployment, and income using World Bank/UNDP data (Mann–Whitney U tests, correlation analysis).
-
-## Resume
+## 📄 Resume
 
 [Full resume (PDF)](resume/Quan_Resume.pdf)
 
-## Beyond the data
+## 💻 Tech Stack
 
-Off the clock: usually deep in a strategy game, an anime backlog, or chasing a tennis rally.
+![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat&logo=pandas&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat&logo=powerbi&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat&logo=github&logoColor=white) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=flat&logo=markdown&logoColor=white)
 
-## Connect
+## 🌐 Socials
 
-[LinkedIn](https://linkedin.com/in/chinh-quan-nguyen) · [Email](mailto:chquan.nguyen@gmail.com)
+[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/nguyen.chinhquan.58) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/chinh-quan-nguyen-797856252) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:chquan.nguyen@gmail.com)
+
+## 📊 GitHub Stats
+
+![](https://github-readme-stats.shion.dev/api?username=n9hquan&theme=codeSTACKr&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=n9hquan&theme=codeSTACKr&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=n9hquan&theme=codeSTACKr&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+### ✍️ Random Dev Quote
+
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+
+---
+
+[![](https://komarev.com/ghpvc/?username=n9hquan&icon=0&color=0)](https://visitcount.itsvg.in)
