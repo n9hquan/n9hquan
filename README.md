@@ -21,7 +21,7 @@ CS student who likes turning messy data into dashboards and answers people can a
 
 </div>
 
-## Reach me through
+## Contact
 
 <div align="center">
 
