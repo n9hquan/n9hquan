@@ -7,7 +7,6 @@ CS student who likes turning messy data into dashboards and answers people can a
 - **Looking to collaborate on:** Data analysis / dashboard projects, especially with messy real-world datasets
 - **Looking for help with:** Landing my first full-time Data Analyst role
 - **Ask me about:** Data cleaning, Power BI dashboards, or ETL with Python
-- **Fun fact:** My browser tabs are evenly split between anime, ranked games, and spreadsheets
 
 ## Resume
 
